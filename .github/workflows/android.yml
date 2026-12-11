@@ -19,7 +19,7 @@ jobs:
           ZIP=$(find . -maxdepth 1 -name "*.zip" | head -n 1)
           test -n "$ZIP"
           unzip "$ZIP" -d extracted
-          cp -a extracted/LCDLineHelper/. .
+          cp -a extracted/BlackVoid/. .
 
       - name: Fix JVM target compatibility
         run: |
